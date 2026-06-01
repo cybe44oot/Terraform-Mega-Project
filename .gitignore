@@ -1,0 +1,36 @@
+# Terraform directory
+.terraform/
+
+# Terraform state files - very important, may contain secrets
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform lock/info backups
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan files
+*.tfplan
+*.plan
+
+# CLI config
+.terraformrc
+terraform.rc
+
+# Downloaded binaries/files
+kubectl
+kubectl.sha256
+eksctl_Linux_amd64.tar.gz
+
+# OS/editor files
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
